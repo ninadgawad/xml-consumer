@@ -3,6 +3,7 @@ package com.ninadgawad.xmlconsumer;
 import com.ninadgawad.xmlconsumer.alerts.AlertParser;
 import com.ninadgawad.xmlconsumer.drug.DrugLabelParser;
 import com.ninadgawad.xmlconsumer.drug.DrugListingParser;
+import com.ninadgawad.xmlconsumer.metar.MetarParser;
 import com.ninadgawad.xmlconsumer.quakes.QuakeParser;
 import java.io.InputStream;
 import java.util.ArrayList;
@@ -17,7 +18,7 @@ import java.util.stream.Stream;
  * @param <T> the record type produced
  */
 public sealed interface FeedParser<T>
-    permits AlertParser, DrugLabelParser, DrugListingParser, QuakeParser {
+    permits AlertParser, DrugLabelParser, DrugListingParser, MetarParser, QuakeParser {
 
   /**
    * Reads a document, handing each record to {@code sink} as soon as it is complete.
