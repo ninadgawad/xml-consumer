@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<q:quakeml xmlns="http://quakeml.org/xmlns/bed/1.2" xmlns:anss="http://anss.org/xmlns/event/0.1" xmlns:catalog="http://anss.org/xmlns/catalog/0.1" xmlns:q="http://quakeml.org/xmlns/quakeml/1.2">
+ <eventParameters publicID="quakeml:earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.quakeml">
+  <event catalog:datasource="ci" catalog:eventsource="ci" catalog:eventid="41589816" publicID="quakeml:earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41589816.quakeml">
+   <description>
+    <type>earthquake name</type>
+    <text>16 km W of Searles Valley, CA</text>
+   </description>
+   <origin catalog:datasource="ci" catalog:dataid="ci41589816" catalog:eventsource="ci" catalog:eventid="41589816" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/ci41589816/ci/1797213354270">
+    <time>
+     <value>2026-12-14T01:52:35.840Z</value>
+    </time>
+    <longitude>
+     <value>-117.58583</value>
+    </longitude>
+    <latitude>
+     <value>35.764</value>
+    </latitude>
+    <depth>
+     <value>6750</value>
+     <uncertainty>670</uncertainty>
+    </depth>
+    <originUncertainty>
+     <horizontalUncertainty>170</horizontalUncertainty>
+     <preferredDescription>horizontal uncertainty</preferredDescription>
+    </originUncertainty>
+    <quality>
+     <usedPhaseCount>52</usedPhaseCount>
+     <usedStationCount>29</usedStationCount>
+     <standardError>0.14</standardError>
+     <azimuthalGap>63</azimuthalGap>
+     <minimumDistance>0.1519</minimumDistance>
+    </quality>
+    <evaluationMode>automatic</evaluationMode>
+    <creationInfo>
+     <agencyID>CI</agencyID>
+     <creationTime>2026-12-14T01:55:54.270Z</creationTime>
+     <version>3</version>
+    </creationInfo>
+   </origin>
+   <magnitude catalog:datasource="ci" catalog:dataid="ci41589816" catalog:eventsource="ci" catalog:eventid="41589816" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/ci41589816/ci/1797213354270#magnitude">
+    <mag>
+     <value>1.31</value>
+     <uncertainty>0.22</uncertainty>
+    </mag>
+    <type>ml</type>
+    <stationCount>24</stationCount>
+    <originID>quakeml:earthquake.usgs.gov/pdl/products/origin/ci41589816/ci/1797213354270</originID>
+    <evaluationMode>automatic</evaluationMode>
+    <creationInfo>
+     <agencyID>CI</agencyID>
+     <creationTime>2026-12-14T01:55:54.270Z</creationTime>
+    </creationInfo>
+   </magnitude>
+   <preferredOriginID>quakeml:earthquake.usgs.gov/pdl/products/origin/ci41589816/ci/1797213354270</preferredOriginID>
+   <preferredMagnitudeID>quakeml:earthquake.usgs.gov/pdl/products/origin/ci41589816/ci/1797213354270#magnitude</preferredMagnitudeID>
+   <type>earthquake</type>
+   <creationInfo>
+    <agencyID>ci</agencyID>
+    <creationTime>2026-12-14T01:55:55.697Z</creationTime>
+    <version>3</version>
+   </creationInfo>
+  </event>
+  <event catalog:datasource="ci" catalog:eventsource="ci" catalog:eventid="41588912" publicID="quakeml:earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41588912.quakeml">
+   <description>
+    <type>earthquake name</type>
+    <text>4 km SE of Home Gardens, CA</text>
+   </description>
+   <origin catalog:datasource="ci" catalog:dataid="ci41588912" catalog:eventsource="ci" catalog:eventid="41588912" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/ci41588912/ci/1797035065530">
+    <time>
+     <value>2026-12-11T19:30:19.430Z</value>
+    </time>
+    <longitude>
+     <value>-117.49467</value>
+    </longitude>
+    <latitude>
+     <value>33.84667</value>
+    </latitude>
+    <depth>
+     <value>-240</value>
+     <uncertainty>31610</uncertainty>
+    </depth>
+    <originUncertainty>
+     <horizontalUncertainty>290</horizontalUncertainty>
+     <preferredDescription>horizontal uncertainty</preferredDescription>
+    </originUncertainty>
+    <quality>
+     <usedPhaseCount>49</usedPhaseCount>
+     <usedStationCount>49</usedStationCount>
+     <standardError>0.2</standardError>
+     <azimuthalGap>78</azimuthalGap>
+     <minimumDistance>0.05059</minimumDistance>
+    </quality>
+    <evaluationMode>manual</evaluationMode>
+    <creationInfo>
+     <agencyID>CI</agencyID>
+     <creationTime>2026-12-12T00:24:25.530Z</creationTime>
+     <version>6</version>
+    </creationInfo>
+   </origin>
+   <magnitude catalog:datasource="ci" catalog:dataid="ci41588912" catalog:eventsource="ci" catalog:eventid="41588912" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/ci41588912/ci/1797035065530#magnitude">
+    <mag>
+     <value>1.66</value>
+     <uncertainty>0.16</uncertainty>
+    </mag>
+    <type>ml</type>
+    <stationCount>76</stationCount>
+    <originID>quakeml:earthquake.usgs.gov/pdl/products/origin/ci41588912/ci/1797035065530</originID>
+    <evaluationMode>manual</evaluationMode>
+    <creationInfo>
+     <agencyID>CI</agencyID>
+     <creationTime>2026-12-12T00:24:25.530Z</creationTime>
+    </creationInfo>
+   </magnitude>
+   <preferredOriginID>quakeml:earthquake.usgs.gov/pdl/products/origin/ci41588912/ci/1797035065530</preferredOriginID>
+   <preferredMagnitudeID>quakeml:earthquake.usgs.gov/pdl/products/origin/ci41588912/ci/1797035065530#magnitude</preferredMagnitudeID>
+   <type>quarry blast</type>
+   <creationInfo>
+    <agencyID>ci</agencyID>
+    <creationTime>2026-12-12T00:24:40.126Z</creationTime>
+    <version>6</version>
+   </creationInfo>
+  </event>
+  <event catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000uh1u" publicID="quakeml:earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh1u.quakeml">
+   <description>
+    <type>earthquake name</type>
+    <text>289 km ESE of Attu Station, Alaska</text>
+   </description>
+   <origin catalog:datasource="us" catalog:dataid="us6000uh1u" catalog:eventsource="us" catalog:eventid="6000uh1u" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uh1u/us/1796832419040">
+    <time>
+     <value>2026-12-08T16:19:31.786Z</value>
+    </time>
+    <longitude>
+     <value>177.0305</value>
+    </longitude>
+    <latitude>
+     <value>51.744</value>
+    </latitude>
+    <depth>
+     <value>6892</value>
+     <uncertainty>8566</uncertainty>
+    </depth>
+    <originUncertainty>
+     <horizontalUncertainty>3050</horizontalUncertainty>
+     <preferredDescription>horizontal uncertainty</preferredDescription>
+    </originUncertainty>
+    <quality>
+     <usedPhaseCount>30</usedPhaseCount>
+     <usedStationCount>20</usedStationCount>
+     <standardError>0.58</standardError>
+     <azimuthalGap>196</azimuthalGap>
+     <minimumDistance>0.94</minimumDistance>
+    </quality>
+    <evaluationMode>manual</evaluationMode>
+    <creationInfo>
+     <agencyID>us</agencyID>
+     <creationTime>2026-12-09T16:06:59.040Z</creationTime>
+    </creationInfo>
+   </origin>
+   <preferredOriginID>quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uh1u/us/1796832419040</preferredOriginID>
+   <type>earthquake</type>
+   <creationInfo>
+    <agencyID>us</agencyID>
+    <creationTime>2026-12-09T16:06:59.040Z</creationTime>
+   </creationInfo>
+  </event>
+  <event catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000uee5" publicID="quakeml:earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uee5.quakeml">
+   <description>
+    <type>earthquake name</type>
+    <text>295 km ESE of Attu Station, Alaska</text>
+   </description>
+   <origin catalog:datasource="us" catalog:dataid="us6000uee5" catalog:eventsource="us" catalog:eventid="6000uee5" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uee5/us/1796008770040">
+    <time>
+     <value>2026-11-30T03:07:41.480Z</value>
+    </time>
+    <longitude>
+     <value>177.1494</value>
+    </longitude>
+    <latitude>
+     <value>51.7693</value>
+    </latitude>
+    <depth>
+     <value>10000</value>
+     <uncertainty>1841</uncertainty>
+    </depth>
+    <originUncertainty>
+     <horizontalUncertainty>7630</horizontalUncertainty>
+     <preferredDescription>horizontal uncertainty</preferredDescription>
+    </originUncertainty>
+    <quality>
+     <usedPhaseCount>82</usedPhaseCount>
+     <usedStationCount>82</usedStationCount>
+     <standardError>1.42</standardError>
+     <azimuthalGap>37</azimuthalGap>
+     <minimumDistance>0.901</minimumDistance>
+    </quality>
+    <evaluationMode>manual</evaluationMode>
+    <creationInfo>
+     <agencyID>us</agencyID>
+     <creationTime>2026-11-30T03:19:30.040Z</creationTime>
+    </creationInfo>
+   </origin>
+   <magnitude catalog:datasource="us" catalog:dataid="us6000uee5" catalog:eventsource="us" catalog:eventid="6000uee5" publicID="quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uee5/us/1796008770040#magnitude">
+    <mag>
+     <value>7.4</value>
+     <uncertainty>0.048</uncertainty>
+    </mag>
+    <type>mww</type>
+    <stationCount>42</stationCount>
+    <originID>quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uee5/us/1796008770040</originID>
+    <evaluationMode>manual</evaluationMode>
+    <creationInfo>
+     <agencyID>us</agencyID>
+     <creationTime>2026-11-30T03:19:30.040Z</creationTime>
+    </creationInfo>
+   </magnitude>
+   <preferredOriginID>quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uee5/us/1796008770040</preferredOriginID>
+   <preferredMagnitudeID>quakeml:earthquake.usgs.gov/pdl/products/origin/us6000uee5/us/1796008770040#magnitude</preferredMagnitudeID>
+   <type>earthquake</type>
+   <creationInfo>
+    <agencyID>us</agencyID>
+    <creationTime>2026-12-13T03:17:48.596Z</creationTime>
+   </creationInfo>
+  </event>
+  <creationInfo>
+   <creationTime>2026-12-14T01:56:10.000Z</creationTime>
+  </creationInfo>
+ </eventParameters>
+</q:quakeml>
