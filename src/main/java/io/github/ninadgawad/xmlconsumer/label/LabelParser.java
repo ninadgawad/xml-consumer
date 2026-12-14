@@ -31,7 +31,7 @@ public final class LabelParser implements FeedParser<Label> {
     var dom = new Dom();
     var roots = dom.nodes(document, "/v3:document");
     if (roots.isEmpty()) {
-      throw new FeedParseException("Not a drug label: the root element is not an HL7 document");
+      throw new FeedParseException("Not a medicine label: the root element is not an HL7 document");
     }
     Node root = roots.getFirst();
 

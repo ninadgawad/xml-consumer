@@ -4,7 +4,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 
-/** The structured data of one drug label. */
+/** The structured data of one medicine label. */
 public record Label(
     String setId,
     int version,

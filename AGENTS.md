@@ -4,7 +4,7 @@ Guidance for AI coding agents and human contributors working in this repository.
 
 ## Project
 
-Secure, zero-dependency Java 21 parsers for open-data XML feeds (FDA drug labels, NWS weather alerts, USGS earthquakes, aviation METAR), plus a small CLI. Maven project, JPMS module `io.github.ninadgawad.xmlconsumer`. The only dependencies are test-scoped (JUnit, AssertJ). Do not add runtime dependencies.
+Secure, zero-dependency Java 21 parsers for open-data XML feeds (FDA medicine labels, NWS weather alerts, USGS earthquakes, aviation METAR), plus a small CLI. Maven project, JPMS module `io.github.ninadgawad.xmlconsumer`. The only dependencies are test-scoped (JUnit, AssertJ). Do not add runtime dependencies.
 
 ## Commands
 
@@ -15,7 +15,7 @@ Use the Maven wrapper (`./mvnw`, or `mvnw.cmd` on Windows).
 - Single test: `./mvnw test -Dtest=QuakeParserTest` (or `-Dtest=QuakeParserTest#methodName`)
 - Live-network tests (tagged `live`, excluded by default): `./mvnw test -Plive`
 - Auto-format: `./mvnw spotless:apply` (google-java-format, 2-space indent, 100 columns, see `.editorconfig`)
-- Run the CLI: `java -jar target/xml-consumer-0.1.0.jar help` (commands: `drug`, `alerts`, `quakes`, `metar`, `all`, `bench`)
+- Run the CLI: `java -jar target/xml-consumer-0.1.0.jar help` (commands: `medicine`, `alerts`, `quakes`, `metar`, `all`, `bench`)
 
 The compiler runs with `-Xlint:all -Werror`, so any warning fails the build.
 

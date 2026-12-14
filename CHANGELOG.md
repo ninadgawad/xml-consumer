@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** the `drug` command is now `medicine`.
+
 ## [0.1.0] - 2026-12-13
 
 ### Added

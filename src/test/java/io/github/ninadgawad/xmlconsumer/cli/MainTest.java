@@ -37,7 +37,7 @@ class MainTest {
 
   @ParameterizedTest
   @CsvSource({
-    "drug, label.xml, DUVYZAT",
+    "medicine, label.xml, DUVYZAT",
     "alerts, alerts.xml, Example Event",
     "quakes, quakes.xml, quarry blast",
     "metar, metar.xml, PANC"
@@ -66,9 +66,9 @@ class MainTest {
       strings = {
         "",
         "nonsense",
-        "drug",
-        "drug --setid not-a-uuid",
-        "drug --name x --file y",
+        "medicine",
+        "medicine --setid not-a-uuid",
+        "medicine --name x --file y",
         "metar",
         "metar --station K",
         "metar --station KJFK --hours 0",

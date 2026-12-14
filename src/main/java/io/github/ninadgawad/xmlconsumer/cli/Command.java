@@ -16,7 +16,7 @@ sealed interface Command {
 
   Common common();
 
-  record Drug(
+  record Medicine(
       Optional<String> name, Optional<String> setId, Optional<Path> file, int top, Common common)
       implements Command {}
 

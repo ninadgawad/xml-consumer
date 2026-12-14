@@ -66,7 +66,7 @@ final class ArgumentParser {
             take("--verbose").isPresent());
     Command command =
         switch (name) {
-          case "drug" -> drug(common);
+          case "medicine" -> medicine(common);
           case "alerts" ->
               new Command.Alerts(
                   take("--area").map(v -> matching(AREA, "--area", v.toUpperCase(Locale.ROOT))),
@@ -103,20 +103,22 @@ final class ArgumentParser {
     return command;
   }
 
-  private Command drug(Command.Common common) {
-    var drug =
-        new Command.Drug(
+  private Command medicine(Command.Common common) {
+    var medicine =
+        new Command.Medicine(
             take("--name"),
             take("--setid").map(v -> matching(SET_ID, "--setid", v)),
             file(),
             top(),
             common);
     long sources =
-        Stream.of(drug.name(), drug.setId(), drug.file()).filter(Optional::isPresent).count();
+        Stream.of(medicine.name(), medicine.setId(), medicine.file())
+            .filter(Optional::isPresent)
+            .count();
     if (sources != 1) {
-      throw new UsageException("drug needs exactly one of --name, --setid or --file");
+      throw new UsageException("medicine needs exactly one of --name, --setid or --file");
     }
-    return drug;
+    return medicine;
   }
 
   private Command metar(Command.Common common) {

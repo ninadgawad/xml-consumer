@@ -10,7 +10,7 @@
   <packaging>jar</packaging>
 
   <name>xml-consumer</name>
-  <description>Secure, zero-dependency Java 21 parsers for open-data XML feeds (drug labels, weather alerts, earthquakes, aviation weather).</description>
+  <description>Secure, zero-dependency Java 21 parsers for open-data XML feeds (medicine labels, weather alerts, earthquakes, aviation weather).</description>
   <url>https://github.io/github/ninadgawad/xml-consumer</url>
   <inceptionYear>2026</inceptionYear>
 

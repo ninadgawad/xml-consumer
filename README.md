@@ -12,7 +12,7 @@ reference for reading XML securely with nothing but the JDK.
 
 | Command | Feed | Technique | Also shows |
 |---|---|---|---|
-| `drug` | [DailyMed drug labels](https://dailymed.nlm.nih.gov/) (US National Library of Medicine) | DOM + XPath | custom `NamespaceContext` for HL7 v3, data held in attributes |
+| `medicine` | [DailyMed medicine labels](https://dailymed.nlm.nih.gov/) (US National Library of Medicine) | DOM + XPath | custom `NamespaceContext` for HL7 v3, data held in attributes |
 | `alerts` | [Active weather alerts](https://www.weather.gov/documentation/services-web-api) (National Weather Service) | StAX cursor, `XMLStreamReader` | Atom mixed with CAP 1.2, open-ended named parameters |
 | `quakes` | [Earthquakes](https://earthquake.usgs.gov/earthquakes/feed/v1.0/quakeml.php) (US Geological Survey) | Streaming StAX, `XMLEventReader` | constant memory on large files, optional XSD validation |
 | `metar` | [Airport weather reports](https://aviationweather.gov/data/api/) (Aviation Weather Center) | SAX, `DefaultHandler` | optional and empty fields, sealed result types |
@@ -36,12 +36,12 @@ In the examples below, `xml-consumer` stands for `java -jar target/xml-consumer-
 ## Command line
 
 ```text
-xml-consumer drug    --name <drug> | --setid <uuid> | --file <label.xml>   [--top n]
-xml-consumer alerts  [--area CA] [--severity extreme|severe|moderate|minor] [--top n] [--file f]
-xml-consumer quakes  [--window hour|day|week|month] [--min-magnitude m] [--validate] [--top n] [--file f]
-xml-consumer metar   --station KJFK,KSFO [--hours n] | --file <metar.xml>
+xml-consumer medicine --name <medicine> | --setid <uuid> | --file <label.xml>   [--top n]
+xml-consumer alerts   [--area CA] [--severity extreme|severe|moderate|minor] [--top n] [--file f]
+xml-consumer quakes   [--window hour|day|week|month] [--min-magnitude m] [--validate] [--top n] [--file f]
+xml-consumer metar    --station KJFK,KSFO [--hours n] | --file <metar.xml>
 xml-consumer all
-xml-consumer bench   [--file f]
+xml-consumer bench    [--file f]
 ```
 
 Every command accepts `--format table|csv|json`, `--no-cache` and `--verbose`. Exit codes: `0` ok,
@@ -57,23 +57,23 @@ Output from the live feeds on 13 December 2026, shortened.
 
 ```text
 $ xml-consumer all
-feed          records  highlight
-------------  -------  ---------------------------------------------------------
-alerts        632      severe 102, moderate 281, minor 248, unknown 1
-quakes (24h)  220      strongest M5.4 79 km ENE of Dingxi, China
-metar         4        KDEN VFR, KJFK VFR, KORD VFR, KSFO VFR
-drug labels   5        newest: DUVYZAT (GIVINOSTAT) SUSPENSION [ITALFARMACO SPA]
+feed             records  highlight
+---------------  -------  ---------------------------------------------------------
+alerts           633      severe 103, moderate 280, minor 249, unknown 1
+quakes (24h)     222      strongest M5.4 79 km ENE of Dingxi, China
+metar            4        KDEN VFR, KJFK VFR, KORD VFR, KSFO VFR
+medicine labels  5        newest: DUVYZAT (GIVINOSTAT) SUSPENSION [ITALFARMACO SPA]
 ```
 
 ```text
-$ xml-consumer drug --name ibuprofen --top 3
+$ xml-consumer medicine --name ibuprofen --top 3
 set_id                                version  published   title
 ------------------------------------  -------  ----------  ----------------------------------------------------
 1b1e1578-3ff5-47a4-a53b-c19512d0f953  3        2026-12-11  IBUPROFEN TABLET, FILM COATED [REMEDYREPACK INC.]
 266c8441-f1ac-61f8-e063-6394a90a89c3  2        2026-12-11  IBUPROFEN TABLET [COUPLER LLC]
 266d7b87-8b21-3db2-e063-6394a90a4de0  2        2026-12-11  IBUPROFEN TABLET [COUPLER LLC]
 
-$ xml-consumer drug --setid 1261e506-f078-4f8d-9738-b8c5aa01e7f8
+$ xml-consumer medicine --setid 1261e506-f078-4f8d-9738-b8c5aa01e7f8
 ...
 product  role      ingredient      unii        strength
 -------  --------  --------------  ----------  --------------
@@ -180,7 +180,7 @@ io.github.ninadgawad.xmlconsumer      FeedParser (sealed) and the exception hier
 
 ## Roadmap
 
-- Read the narrative sections of drug labels, not only the structured product data.
+- Read the narrative sections of medicine labels, not only the structured product data.
 - Parse TAF forecasts, and the IWXXM form of aviation weather.
 - Read individual CAP 1.2 alert messages.
 - An optional module showing JAXB / Jakarta XML Binding.

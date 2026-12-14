@@ -21,14 +21,14 @@ final class Endpoints {
 
   private Endpoints() {}
 
-  static Endpoint drugSearch(Optional<String> name, int pageSize) {
+  static Endpoint medicineSearch(Optional<String> name, int pageSize) {
     String query =
         name.map(n -> "drug_name=" + URLEncoder.encode(n, StandardCharsets.UTF_8) + "&").orElse("");
     return new Endpoint(
         URI.create(DAILYMED + ".xml?" + query + "pagesize=" + Math.min(pageSize, 100)), LIVE_AGE);
   }
 
-  static Endpoint drugLabel(String setId) {
+  static Endpoint medicineLabel(String setId) {
     return new Endpoint(URI.create(DAILYMED + "/" + setId + ".xml"), LABEL_AGE);
   }
 

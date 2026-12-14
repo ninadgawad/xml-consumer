@@ -7,7 +7,7 @@ authoritative.
 > **Not for medical, safety or operational use.** Do not use this tool to make decisions about
 > medication, severe weather, earthquake response or flight. Use the publisher's official service.
 
-## Drug labels: DailyMed
+## Medicine labels: DailyMed
 
 - **Publisher:** US National Library of Medicine (NLM)
 - **URL:** `https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.xml` and `.../spls/{setid}.xml`

@@ -33,13 +33,13 @@ public final class Main {
       Usage: xml-consumer <command> [options]
 
       Commands:
-        drug    --name <drug> | --setid <uuid> | --file <label.xml>   [--top n]
-        alerts  [--area CA] [--severity extreme|severe|moderate|minor] [--top n] [--file f]
-        quakes  [--window hour|day|week|month] [--min-magnitude m] [--validate] [--top n]
-                [--file f]
-        metar   --station KJFK,KSFO [--hours n] | --file <metar.xml>
-        all     fetch every feed at once and print a summary
-        bench   [--file f]   compare DOM and StAX on a month of earthquakes
+        medicine --name <medicine> | --setid <uuid> | --file <label.xml>   [--top n]
+        alerts   [--area CA] [--severity extreme|severe|moderate|minor] [--top n] [--file f]
+        quakes   [--window hour|day|week|month] [--min-magnitude m] [--validate] [--top n]
+                 [--file f]
+        metar    --station KJFK,KSFO [--hours n] | --file <metar.xml>
+        all      fetch every feed at once and print a summary
+        bench    [--file f]   compare DOM and StAX on a month of earthquakes
         help, version
 
       Options for every command:
@@ -112,7 +112,7 @@ public final class Main {
 
   private static int runFeed(Command command, Runner runner, PrintStream out) {
     switch (command) {
-      case Command.Drug drug -> runner.drug(drug);
+      case Command.Medicine medicine -> runner.medicine(medicine);
       case Command.Alerts alerts -> runner.alerts(alerts);
       case Command.Quakes quakes -> runner.quakes(quakes);
       case Command.Metars metars -> runner.metar(metars);

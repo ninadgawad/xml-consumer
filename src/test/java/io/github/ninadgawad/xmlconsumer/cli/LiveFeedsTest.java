@@ -53,10 +53,10 @@ class LiveFeedsTest {
 
   @Test
   void labelSearchAndLabel() throws IOException {
-    var listings = parse(new LabelListingParser(), Endpoints.drugSearch(Optional.empty(), 5));
+    var listings = parse(new LabelListingParser(), Endpoints.medicineSearch(Optional.empty(), 5));
     assertThat(listings).hasSize(5);
 
-    var label = parse(new LabelParser(), Endpoints.drugLabel(listings.getFirst().setId()));
+    var label = parse(new LabelParser(), Endpoints.medicineLabel(listings.getFirst().setId()));
     assertThat(label)
         .singleElement()
         .satisfies(l -> {

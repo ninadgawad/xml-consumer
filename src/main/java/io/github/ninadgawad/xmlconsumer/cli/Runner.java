@@ -58,10 +58,10 @@ final class Runner {
     this.err = err;
   }
 
-  void drug(Command.Drug command) {
+  void medicine(Command.Medicine command) {
     Format format = command.common().format();
     if (command.name().isPresent()) {
-      var endpoint = Endpoints.drugSearch(command.name(), command.top());
+      var endpoint = Endpoints.medicineSearch(command.name(), command.top());
       var rows =
           collect(new LabelListingParser(), fetch(endpoint)).stream().map(Views::listing).toList();
       print(format, rows, rows);
@@ -70,7 +70,7 @@ final class Runner {
     var in =
         command
             .setId()
-            .map(id -> fetch(Endpoints.drugLabel(id)))
+            .map(id -> fetch(Endpoints.medicineLabel(id)))
             .orElseGet(() -> openFile(command.file().orElseThrow()));
     Label label = collect(new LabelParser(), in).getFirst();
     if (format == Format.TABLE) {
@@ -170,7 +170,7 @@ final class Runner {
     feeds.put("alerts", this::alertSummary);
     feeds.put("quakes", this::quakeSummary);
     feeds.put("metar", this::metarSummary);
-    feeds.put("drug", this::drugSummary);
+    feeds.put("medicine", this::medicineSummary);
 
     var rows = new ArrayList<SequencedMap<String, Object>>();
     int exitCode = Main.OK;
@@ -232,11 +232,11 @@ final class Runner {
     return row("feed", "metar", "records", reports.size(), "highlight", highlight);
   }
 
-  private SequencedMap<String, Object> drugSummary() {
+  private SequencedMap<String, Object> medicineSummary() {
     var latest =
-        collect(new LabelListingParser(), fetch(Endpoints.drugSearch(Optional.empty(), 5)));
+        collect(new LabelListingParser(), fetch(Endpoints.medicineSearch(Optional.empty(), 5)));
     String highlight = latest.isEmpty() ? "" : "newest: " + latest.getFirst().title();
-    return row("feed", "drug labels", "records", latest.size(), "highlight", highlight);
+    return row("feed", "medicine labels", "records", latest.size(), "highlight", highlight);
   }
 
   private static Comparator<Quake> strongestFirst() {
