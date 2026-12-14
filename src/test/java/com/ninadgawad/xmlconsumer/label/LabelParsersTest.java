@@ -1,4 +1,4 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import static com.ninadgawad.xmlconsumer.security.Payloads.stream;
 import static org.assertj.core.api.Assertions.assertThat;
@@ -14,10 +14,9 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-class DrugParsersTest {
+class LabelParsersTest {
 
-  private final DrugLabel label =
-      Fixtures.parse(new DrugLabelParser(), "drug-label.xml").getFirst();
+  private final Label label = Fixtures.parse(new LabelParser(), "label.xml").getFirst();
 
   @Test
   void readsTheLabelHeader() {
@@ -59,7 +58,7 @@ class DrugParsersTest {
 
   @Test
   void readsSearchResults() {
-    var results = Fixtures.parse(new DrugListingParser(), "drug-listing.xml");
+    var results = Fixtures.parse(new LabelListingParser(), "label-listing.xml");
 
     assertThat(results).hasSize(4);
     assertThat(results.getFirst().published()).contains(LocalDate.of(2026, 12, 11));
@@ -68,22 +67,22 @@ class DrugParsersTest {
 
   @Test
   void rejectsOtherDocuments() {
-    assertThatThrownBy(() -> new DrugLabelParser().parse(stream("<r/>")))
+    assertThatThrownBy(() -> new LabelParser().parse(stream("<r/>")))
         .isInstanceOf(FeedParseException.class);
-    assertThatThrownBy(() -> new DrugListingParser().parse(stream("<r/>")))
+    assertThatThrownBy(() -> new LabelListingParser().parse(stream("<r/>")))
         .isInstanceOf(FeedParseException.class);
-    assertThatThrownBy(() -> new DrugListingParser().parse(stream("<r>")))
+    assertThatThrownBy(() -> new LabelListingParser().parse(stream("<r>")))
         .isInstanceOf(FeedParseException.class);
   }
 
   @Test
   void rejectsHostileDocuments(@TempDir Path temp) throws IOException {
     ParserSecurityAssertions.assertRejectsAttacks(
-        new DrugLabelParser(),
+        new LabelParser(),
         temp,
         "<document xmlns=\"urn:hl7-org:v3\"><title>",
         "</title></document>");
     ParserSecurityAssertions.assertRejectsAttacks(
-        new DrugListingParser(), temp, "<spls><spl><title>", "</title></spl></spls>");
+        new LabelListingParser(), temp, "<spls><spl><title>", "</title></spl></spls>");
   }
 }

@@ -1,4 +1,4 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import com.ninadgawad.xmlconsumer.FeedParseException;
 import com.ninadgawad.xmlconsumer.FeedParser;
@@ -12,13 +12,13 @@ import java.util.function.Consumer;
 import org.w3c.dom.Node;
 
 /** Reads a page of DailyMed label search results. */
-public final class DrugListingParser implements FeedParser<DrugListing> {
+public final class LabelListingParser implements FeedParser<LabelListing> {
 
   private static final DateTimeFormatter PUBLISHED =
       DateTimeFormatter.ofPattern("MMM dd, yyyy", Locale.US);
 
   @Override
-  public void parse(InputStream in, Consumer<? super DrugListing> sink) {
+  public void parse(InputStream in, Consumer<? super LabelListing> sink) {
     var document = Dom.read(in);
     var dom = new Dom();
     if (dom.nodes(document, "/spls").isEmpty()) {
@@ -29,7 +29,7 @@ public final class DrugListingParser implements FeedParser<DrugListing> {
       String published = dom.text(spl, "published_date");
       try {
         sink.accept(
-            new DrugListing(
+            new LabelListing(
                 dom.text(spl, "setid"),
                 Integer.parseInt(version),
                 dom.text(spl, "title"),

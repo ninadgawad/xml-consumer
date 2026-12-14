@@ -1,4 +1,4 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import java.util.List;
 import java.util.Optional;

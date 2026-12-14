@@ -1,11 +1,11 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 
 /** The structured data of one drug label. */
-public record DrugLabel(
+public record Label(
     String setId,
     int version,
     Optional<LocalDate> effectiveDate,
@@ -14,7 +14,7 @@ public record DrugLabel(
     String labeler,
     List<Product> products) {
 
-  public DrugLabel {
+  public Label {
     products = List.copyOf(products);
   }
 }

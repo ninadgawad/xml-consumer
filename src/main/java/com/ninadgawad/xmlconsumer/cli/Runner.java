@@ -7,10 +7,10 @@ import com.ninadgawad.xmlconsumer.FeedParser;
 import com.ninadgawad.xmlconsumer.XmlConsumerException;
 import com.ninadgawad.xmlconsumer.alerts.AlertParser;
 import com.ninadgawad.xmlconsumer.alerts.WeatherAlert;
-import com.ninadgawad.xmlconsumer.drug.DrugLabel;
-import com.ninadgawad.xmlconsumer.drug.DrugLabelParser;
-import com.ninadgawad.xmlconsumer.drug.DrugListingParser;
 import com.ninadgawad.xmlconsumer.http.XmlSource;
+import com.ninadgawad.xmlconsumer.label.Label;
+import com.ninadgawad.xmlconsumer.label.LabelListingParser;
+import com.ninadgawad.xmlconsumer.label.LabelParser;
 import com.ninadgawad.xmlconsumer.metar.Metar;
 import com.ninadgawad.xmlconsumer.metar.MetarParser;
 import com.ninadgawad.xmlconsumer.output.Format;
@@ -63,7 +63,7 @@ final class Runner {
     if (command.name().isPresent()) {
       var endpoint = Endpoints.drugSearch(command.name(), command.top());
       var rows =
-          collect(new DrugListingParser(), fetch(endpoint)).stream().map(Views::listing).toList();
+          collect(new LabelListingParser(), fetch(endpoint)).stream().map(Views::listing).toList();
       print(format, rows, rows);
       return;
     }
@@ -72,7 +72,7 @@ final class Runner {
             .setId()
             .map(id -> fetch(Endpoints.drugLabel(id)))
             .orElseGet(() -> openFile(command.file().orElseThrow()));
-    DrugLabel label = collect(new DrugLabelParser(), in).getFirst();
+    Label label = collect(new LabelParser(), in).getFirst();
     if (format == Format.TABLE) {
       out.println(Format.printable(label.title()));
       out.println(
@@ -233,7 +233,8 @@ final class Runner {
   }
 
   private SequencedMap<String, Object> drugSummary() {
-    var latest = collect(new DrugListingParser(), fetch(Endpoints.drugSearch(Optional.empty(), 5)));
+    var latest =
+        collect(new LabelListingParser(), fetch(Endpoints.drugSearch(Optional.empty(), 5)));
     String highlight = latest.isEmpty() ? "" : "newest: " + latest.getFirst().title();
     return row("feed", "drug labels", "records", latest.size(), "highlight", highlight);
   }

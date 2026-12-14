@@ -180,7 +180,7 @@
                 <rule>
                   <element>PACKAGE</element>
                   <includes>
-                    <include>com.ninadgawad.xmlconsumer.drug</include>
+                    <include>com.ninadgawad.xmlconsumer.label</include>
                     <include>com.ninadgawad.xmlconsumer.alerts</include>
                     <include>com.ninadgawad.xmlconsumer.quakes</include>
                     <include>com.ninadgawad.xmlconsumer.metar</include>

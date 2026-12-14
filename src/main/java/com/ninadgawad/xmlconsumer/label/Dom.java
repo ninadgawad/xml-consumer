@@ -1,4 +1,4 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import com.ninadgawad.xmlconsumer.FeedParseException;
 import com.ninadgawad.xmlconsumer.security.XmlSecurity;

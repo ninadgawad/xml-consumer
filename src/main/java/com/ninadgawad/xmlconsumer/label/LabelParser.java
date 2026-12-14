@@ -1,4 +1,4 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import com.ninadgawad.xmlconsumer.FeedParseException;
 import com.ninadgawad.xmlconsumer.FeedParser;
@@ -19,14 +19,14 @@ import org.w3c.dom.Node;
  * <p>A label is a modest, deeply nested document where most values sit in attributes and the wanted
  * pieces are far apart. That is where loading a DOM and querying it with XPath pays off.
  */
-public final class DrugLabelParser implements FeedParser<DrugLabel> {
+public final class LabelParser implements FeedParser<Label> {
 
   private static final String PRODUCTS = "//v3:section/v3:subject/v3:manufacturedProduct";
   private static final String ORGANIZATION =
       "/v3:document/v3:author/v3:assignedEntity/v3:representedOrganization/v3:name";
 
   @Override
-  public void parse(InputStream in, Consumer<? super DrugLabel> sink) {
+  public void parse(InputStream in, Consumer<? super Label> sink) {
     var document = Dom.read(in);
     var dom = new Dom();
     var roots = dom.nodes(document, "/v3:document");
@@ -54,7 +54,7 @@ public final class DrugLabelParser implements FeedParser<DrugLabel> {
     }
 
     sink.accept(
-        new DrugLabel(
+        new Label(
             dom.text(root, "v3:setId/@root"),
             version(dom.text(root, "v3:versionNumber/@value")),
             date(dom.text(root, "v3:effectiveTime/@value")),
