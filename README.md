@@ -1,4 +1,3 @@
-xml-consumer
-============
+# xml-consumer
 
-Project to consume XML files
+Secure, zero-dependency Java 21 parsers for open-data XML feeds. Work in progress.
