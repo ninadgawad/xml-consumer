@@ -146,8 +146,7 @@ public final class Main {
   }
 
   private static XmlSource source(Command.Common common, String contact) {
-    String agent =
-        "xml-consumer/" + version() + " (+https://github.io/github/ninadgawad/xml-consumer)";
+    String agent = "xml-consumer/" + version() + " (+https://github.com/ninadgawad/xml-consumer)";
     if (contact != null && !contact.isBlank()) {
       agent += " " + contact.replaceAll("[^\\x20-\\x7e]", "").strip();
     }

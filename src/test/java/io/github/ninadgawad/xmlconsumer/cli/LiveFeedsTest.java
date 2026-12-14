@@ -29,7 +29,7 @@ class LiveFeedsTest {
   private static final XmlSource SOURCE =
       new XmlSource(
           new XmlSource.Options(
-              "xml-consumer-live-tests (+https://github.io/github/ninadgawad/xml-consumer)",
+              "xml-consumer-live-tests (+https://github.com/ninadgawad/xml-consumer)",
               Optional.empty(),
               Duration.ofMinutes(3),
               new TokenBucket(2, 2),
