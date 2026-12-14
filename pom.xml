@@ -145,6 +145,7 @@
         <configuration>
           <archive>
             <manifest>
+              <mainClass>com.ninadgawad.xmlconsumer.cli.Main</mainClass>
               <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
             </manifest>
           </archive>
