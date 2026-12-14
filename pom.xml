@@ -11,7 +11,7 @@
 
   <name>xml-consumer</name>
   <description>Secure, zero-dependency Java 21 parsers for open-data XML feeds (medicine labels, weather alerts, earthquakes, aviation weather).</description>
-  <url>https://github.io/github/ninadgawad/xml-consumer</url>
+  <url>https://github.com/ninadgawad/xml-consumer</url>
   <inceptionYear>2026</inceptionYear>
 
   <licenses>
@@ -25,13 +25,13 @@
     <developer>
       <id>ninadgawad</id>
       <name>Ninad Gawad</name>
-      <url>https://github.io/github/ninadgawad</url>
+      <url>https://github.com/ninadgawad</url>
     </developer>
   </developers>
 
   <scm>
-    <connection>scm:git:https://github.io/github/ninadgawad/xml-consumer.git</connection>
-    <url>https://github.io/github/ninadgawad/xml-consumer</url>
+    <connection>scm:git:https://github.com/ninadgawad/xml-consumer.git</connection>
+    <url>https://github.com/ninadgawad/xml-consumer</url>
   </scm>
 
   <properties>

@@ -1,6 +1,6 @@
 # xml-consumer
 
-[![CI](https://github.io/github/ninadgawad/xml-consumer/actions/workflows/ci.yml/badge.svg)](https://github.io/github/ninadgawad/xml-consumer/actions/workflows/ci.yml)
+[![CI](https://github.com/ninadgawad/xml-consumer/actions/workflows/ci.yml/badge.svg)](https://github.com/ninadgawad/xml-consumer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Java 21](https://img.shields.io/badge/Java-21-orange.svg)
 
@@ -25,7 +25,7 @@ decisions.**
 You need JDK 21 or newer.
 
 ```bash
-git clone https://github.io/github/ninadgawad/xml-consumer.git
+git clone https://github.com/ninadgawad/xml-consumer.git
 cd xml-consumer
 ./mvnw package
 java -jar target/xml-consumer-0.1.0.jar all
