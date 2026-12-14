@@ -1,0 +1,18 @@
+name: New feed request
+description: Propose another open-data XML feed
+labels: [new feed]
+body:
+  - type: input
+    attributes:
+      label: Feed URL
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Publisher and link to the terms of use
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What makes it interesting
+      description: Size, namespaces, schema, or an XML technique it would show.
