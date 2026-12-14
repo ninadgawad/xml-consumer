@@ -1,5 +1,6 @@
 package com.ninadgawad.xmlconsumer;
 
+import com.ninadgawad.xmlconsumer.alerts.AlertParser;
 import com.ninadgawad.xmlconsumer.drug.DrugLabelParser;
 import com.ninadgawad.xmlconsumer.drug.DrugListingParser;
 import java.io.InputStream;
@@ -14,7 +15,7 @@ import java.util.stream.Stream;
  *
  * @param <T> the record type produced
  */
-public sealed interface FeedParser<T> permits DrugLabelParser, DrugListingParser {
+public sealed interface FeedParser<T> permits AlertParser, DrugLabelParser, DrugListingParser {
 
   /**
    * Reads a document, handing each record to {@code sink} as soon as it is complete.

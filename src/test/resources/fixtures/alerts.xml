@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+    <id>https://api.weather.gov/alerts.atom?active=1</id>
+    <generator>NWS CAP Server</generator>
+    <updated>2026-12-14T01:53:36+00:00</updated>
+    <author>
+        <name>NWS webmaster</name>
+    </author>
+    <title>Current watches, warnings, and advisories</title>
+    <link rel="self" href="https://api.weather.gov/alerts.atom?active=1"/>
+    <entry>
+        <id>https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3f3222e60b80b8c3b8190bea2dc1537b918db02e.001.1</id>
+        <link rel="alternate" href="https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3f3222e60b80b8c3b8190bea2dc1537b918db02e.001.1.cap"/>
+        <updated>2026-12-13T19:52:00-06:00</updated>
+        <published>2026-12-13T19:52:00-06:00</published>
+        <author>
+            <name>NWS</name>
+        </author>
+        <title>Special Weather Statement issued December 13 at 7:52PM CST by NWS New Orleans LA</title>
+        <summary>At 752 PM CST, Doppler radar was tracking a strong thunderstorm 14
+miles southwest of Supreme, or 18 miles south of Napoleonville,
+moving northeast at 45 mph.
+
+HAZARD...Wind gusts up to 40 mph and nickel size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Gusty winds could knock down tree limbs and blow around
+unsecured objects. Minor damage to outdoor objects is
+possible.
+
+Locations impacted include...
+Thibodaux, Napoleonville, Labadieville, Chackbay, Schriever,
+Supreme, Gray, South Vacherie, Convent, North Vacherie and
+Raceland.</summary>
+        <cap:event>Special Weather Statement</cap:event>
+        <cap:sent>2026-12-13T19:52:00-06:00</cap:sent>
+        <cap:effective>2026-12-13T19:52:00-06:00</cap:effective>
+        <cap:onset>2026-12-13T19:52:00-06:00</cap:onset>
+        <cap:expires>2026-12-13T20:30:00-06:00</cap:expires>
+        <cap:status>Actual</cap:status>
+        <cap:msgType>Alert</cap:msgType>
+        <cap:category>Met</cap:category>
+        <cap:urgency>Expected</cap:urgency>
+        <cap:severity>Moderate</cap:severity>
+        <cap:certainty>Observed</cap:certainty>
+        <cap:areaDesc>Assumption; St. James; Upper Lafourche; Upper Terrebonne</cap:areaDesc>
+        <cap:polygon>29.84,-91.14 30.12,-90.84 29.92,-90.67 29.89,-90.66 29.89,-90.64 29.75,-90.51 29.62,-91.00 29.62,-91.06 29.63,-91.08 29.64,-91.09 29.64,-91.11 29.70,-91.10 29.73,-91.11 29.74,-91.10 29.76,-91.09 29.77,-91.10 29.80,-91.09 29.83,-91.11 29.84,-91.14</cap:polygon>
+        <cap:geocode>
+            <valueName>SAME</valueName>
+            <value>022007</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>SAME</valueName>
+            <value>022093</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>SAME</valueName>
+            <value>022057</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>SAME</valueName>
+            <value>022109</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>UGC</valueName>
+            <value>LAZ056</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>UGC</valueName>
+            <value>LAZ057</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>UGC</valueName>
+            <value>LAZ094</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>UGC</valueName>
+            <value>LAZ096</value>
+        </cap:geocode>
+        <cap:parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>SPSLIX</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WWUS84 KLIX 140152</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>NWSheadline</valueName>
+            <value>A STRONG THUNDERSTORM WILL IMPACT SOUTHWESTERN ST. JAMES... NORTHWESTERN LAFOURCHE...NORTH CENTRAL TERREBONNE AND EASTERN ASSUMPTION PARISHES UNTIL 830 PM CST</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>eventMotionDescription</valueName>
+            <value>2026-12-14T01:51:00-00:00...storm...238DEG...40KT...29.69,-91.13</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>maxWindGust</valueName>
+            <value>40 MPH</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>maxHailSize</valueName>
+            <value>0.88</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </cap:parameter>
+        <cap:scope>Public</cap:scope>
+        <cap:code>IPAWSv1.0</cap:code>
+        <cap:language>en-US</cap:language>
+        <cap:web>http://www.weather.gov</cap:web>
+        <cap:eventCode>
+            <valueName>SAME</valueName>
+            <value>SPS</value>
+        </cap:eventCode>
+        <cap:eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SPS</value>
+        </cap:eventCode>
+    </entry>
+    <entry>
+        <id>https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0-KEEPALIVE-17643</id>
+        <link rel="alternate" href="https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0-KEEPALIVE-17643.cap"/>
+        <updated>2026-12-14T01:53:32+00:00</updated>
+        <published>2026-12-14T01:53:32+00:00</published>
+        <author>
+            <name>NWS</name>
+        </author>
+        <title/>
+        <summary>Monitoring message only. Please disregard.</summary>
+        <cap:event>Test Message</cap:event>
+        <cap:sent>2026-12-14T01:53:32+00:00</cap:sent>
+        <cap:effective>2026-12-14T01:53:32+00:00</cap:effective>
+        <cap:expires>2026-12-14T02:03:32+00:00</cap:expires>
+        <cap:status>Test</cap:status>
+        <cap:msgType>Alert</cap:msgType>
+        <cap:category>Met</cap:category>
+        <cap:urgency>Unknown</cap:urgency>
+        <cap:severity>Unknown</cap:severity>
+        <cap:certainty>Unknown</cap:certainty>
+        <cap:areaDesc>Montgomery</cap:areaDesc>
+        <cap:polygon/>
+        <cap:geocode>
+            <valueName>SAME</valueName>
+            <value>024031</value>
+        </cap:geocode>
+        <cap:geocode>
+            <valueName>UGC</valueName>
+            <value>MDC031</value>
+        </cap:geocode>
+        <cap:parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>KEPWBC</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>NZUS91 KWBC 140153</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </cap:parameter>
+        <cap:parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </cap:parameter>
+        <cap:scope>Public</cap:scope>
+        <cap:code>IPAWSv1.0</cap:code>
+        <cap:language>en-US</cap:language>
+        <cap:web>http://www.weather.gov</cap:web>
+        <cap:eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </cap:eventCode>
+        <cap:eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>TST</value>
+        </cap:eventCode>
+    </entry>
+    <entry>
+  <id>urn:example:edge-case</id>
+  <title/>
+  <summary></summary>
+  <cap:event>Example Event</cap:event>
+  <cap:effective>2026-12-13T12:00:00-05:00</cap:effective>
+  <cap:expires></cap:expires>
+  <cap:severity>Catastrophic</cap:severity>
+  <cap:areaDesc/>
+  <cap:polygon/>
+  <cap:geocode><valueName>UGC</valueName><value>XXZ001</value></cap:geocode>
+  <cap:geocode><valueName>UGC</valueName><value>XXZ002</value></cap:geocode>
+  <cap:parameter><valueName>EmptyParameter</valueName><value/></cap:parameter>
+</entry>
+</feed>
