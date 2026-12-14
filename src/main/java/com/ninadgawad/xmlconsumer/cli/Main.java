@@ -155,7 +155,8 @@ public final class Main {
             agent,
             common.noCache() ? Optional.empty() : Optional.of(XmlSource.defaultCacheDirectory()),
             Duration.ofMinutes(3),
-            new TokenBucket(10, 10),
+            // Aviation Weather allows 100 requests a minute, the strictest published limit.
+            new TokenBucket(5, 1.5),
             Clock.systemUTC()));
   }
 
