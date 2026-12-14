@@ -1,6 +1,6 @@
 # xml-consumer
 
-[![CI](https://github.com/ninadgawad/xml-consumer/actions/workflows/ci.yml/badge.svg)](https://github.com/ninadgawad/xml-consumer/actions/workflows/ci.yml)
+[![CI](https://github.io/github/ninadgawad/xml-consumer/actions/workflows/ci.yml/badge.svg)](https://github.io/github/ninadgawad/xml-consumer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Java 21](https://img.shields.io/badge/Java-21-orange.svg)
 
@@ -25,7 +25,7 @@ decisions.**
 You need JDK 21 or newer.
 
 ```bash
-git clone https://github.com/ninadgawad/xml-consumer.git
+git clone https://github.io/github/ninadgawad/xml-consumer.git
 cd xml-consumer
 ./mvnw package
 java -jar target/xml-consumer-0.1.0.jar all
@@ -123,7 +123,7 @@ try (InputStream in = Files.newInputStream(Path.of("all_month.quakeml"))) {
 
 `FeedParser.parse(InputStream)` also returns a `Stream`, which reads the whole document first. The
 project is not published to Maven Central; build it with `./mvnw install`
-(`com.ninadgawad:xml-consumer:0.1.0`).
+(`io.github.ninadgawad:xml-consumer:0.1.0`).
 
 ## XML security in Java
 
@@ -132,7 +132,7 @@ Java's XML parsers will by default accept a `DOCTYPE`, which allows:
 - **XXE:** an external entity that reads local files or calls internal URLs.
 - **Entity expansion** ("billion laughs"): a tiny document that expands to gigabytes.
 
-[`XmlSecurity`](src/main/java/com/ninadgawad/xmlconsumer/security/XmlSecurity.java) is the only
+[`XmlSecurity`](src/main/java/io/github/ninadgawad/xmlconsumer/security/XmlSecurity.java) is the only
 class allowed to create a parser.
 
 | API | Hardening |
@@ -171,7 +171,7 @@ sizes were tried in powers of two.
 ## Project layout
 
 ```text
-com.ninadgawad.xmlconsumer      FeedParser (sealed) and the exception hierarchy
+io.github.ninadgawad.xmlconsumer      FeedParser (sealed) and the exception hierarchy
   .security                     XmlSecurity
   .http                         XmlSource, cache, rate limiter
   .label  .alerts  .quakes  .metar     one package per feed
