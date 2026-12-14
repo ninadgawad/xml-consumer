@@ -1,9 +1,9 @@
 package com.ninadgawad.xmlconsumer.cli;
 
 import com.ninadgawad.xmlconsumer.alerts.WeatherAlert;
-import com.ninadgawad.xmlconsumer.drug.DrugLabel;
-import com.ninadgawad.xmlconsumer.drug.DrugListing;
-import com.ninadgawad.xmlconsumer.drug.Ingredient;
+import com.ninadgawad.xmlconsumer.label.Ingredient;
+import com.ninadgawad.xmlconsumer.label.Label;
+import com.ninadgawad.xmlconsumer.label.LabelListing;
 import com.ninadgawad.xmlconsumer.metar.Metar;
 import com.ninadgawad.xmlconsumer.quakes.Quake;
 import java.util.LinkedHashMap;
@@ -18,7 +18,7 @@ final class Views {
 
   private Views() {}
 
-  static SequencedMap<String, Object> listing(DrugListing listing) {
+  static SequencedMap<String, Object> listing(LabelListing listing) {
     return row(
         "set_id", listing.setId(),
         "version", listing.version(),
@@ -27,7 +27,7 @@ final class Views {
   }
 
   /** One row per ingredient. */
-  static List<SequencedMap<String, Object>> ingredients(DrugLabel label) {
+  static List<SequencedMap<String, Object>> ingredients(Label label) {
     return label.products().stream()
         .flatMap(product ->
             product.ingredients().stream()
@@ -42,7 +42,7 @@ final class Views {
   }
 
   /** The whole label, nested, for JSON output. */
-  static SequencedMap<String, Object> label(DrugLabel label) {
+  static SequencedMap<String, Object> label(Label label) {
     var products =
         label.products().stream()
             .map(p ->

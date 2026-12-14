@@ -1,4 +1,4 @@
-package com.ninadgawad.xmlconsumer.drug;
+package com.ninadgawad.xmlconsumer.label;
 
 import java.math.BigDecimal;
 import java.util.Optional;

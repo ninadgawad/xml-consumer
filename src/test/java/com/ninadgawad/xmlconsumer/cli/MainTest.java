@@ -37,7 +37,7 @@ class MainTest {
 
   @ParameterizedTest
   @CsvSource({
-    "drug, drug-label.xml, DUVYZAT",
+    "drug, label.xml, DUVYZAT",
     "alerts, alerts.xml, Example Event",
     "quakes, quakes.xml, quarry blast",
     "metar, metar.xml, PANC"

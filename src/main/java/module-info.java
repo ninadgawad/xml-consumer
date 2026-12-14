@@ -6,7 +6,7 @@ module com.ninadgawad.xmlconsumer {
 
   exports com.ninadgawad.xmlconsumer;
   exports com.ninadgawad.xmlconsumer.alerts;
-  exports com.ninadgawad.xmlconsumer.drug;
+  exports com.ninadgawad.xmlconsumer.label;
   exports com.ninadgawad.xmlconsumer.http;
   exports com.ninadgawad.xmlconsumer.metar;
   exports com.ninadgawad.xmlconsumer.output;
