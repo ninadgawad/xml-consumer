@@ -1,15 +1,15 @@
 /** Secure, zero-dependency parsers for open-data XML feeds. */
-module com.ninadgawad.xmlconsumer {
+module io.github.ninadgawad.xmlconsumer {
   requires java.management;
   requires java.net.http;
   requires transitive java.xml;
 
-  exports com.ninadgawad.xmlconsumer;
-  exports com.ninadgawad.xmlconsumer.alerts;
-  exports com.ninadgawad.xmlconsumer.label;
-  exports com.ninadgawad.xmlconsumer.http;
-  exports com.ninadgawad.xmlconsumer.metar;
-  exports com.ninadgawad.xmlconsumer.output;
-  exports com.ninadgawad.xmlconsumer.quakes;
-  exports com.ninadgawad.xmlconsumer.security;
+  exports io.github.ninadgawad.xmlconsumer;
+  exports io.github.ninadgawad.xmlconsumer.alerts;
+  exports io.github.ninadgawad.xmlconsumer.label;
+  exports io.github.ninadgawad.xmlconsumer.http;
+  exports io.github.ninadgawad.xmlconsumer.metar;
+  exports io.github.ninadgawad.xmlconsumer.output;
+  exports io.github.ninadgawad.xmlconsumer.quakes;
+  exports io.github.ninadgawad.xmlconsumer.security;
 }

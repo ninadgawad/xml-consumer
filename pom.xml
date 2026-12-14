@@ -4,14 +4,14 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>com.ninadgawad</groupId>
+  <groupId>io.github.ninadgawad</groupId>
   <artifactId>xml-consumer</artifactId>
   <version>0.1.0</version>
   <packaging>jar</packaging>
 
   <name>xml-consumer</name>
   <description>Secure, zero-dependency Java 21 parsers for open-data XML feeds (drug labels, weather alerts, earthquakes, aviation weather).</description>
-  <url>https://github.com/ninadgawad/xml-consumer</url>
+  <url>https://github.io/github/ninadgawad/xml-consumer</url>
   <inceptionYear>2026</inceptionYear>
 
   <licenses>
@@ -25,13 +25,13 @@
     <developer>
       <id>ninadgawad</id>
       <name>Ninad Gawad</name>
-      <url>https://github.com/ninadgawad</url>
+      <url>https://github.io/github/ninadgawad</url>
     </developer>
   </developers>
 
   <scm>
-    <connection>scm:git:https://github.com/ninadgawad/xml-consumer.git</connection>
-    <url>https://github.com/ninadgawad/xml-consumer</url>
+    <connection>scm:git:https://github.io/github/ninadgawad/xml-consumer.git</connection>
+    <url>https://github.io/github/ninadgawad/xml-consumer</url>
   </scm>
 
   <properties>
@@ -124,7 +124,7 @@
                 <arg>--add-modules</arg>
                 <arg>jdk.httpserver</arg>
                 <arg>--add-reads</arg>
-                <arg>com.ninadgawad.xmlconsumer=jdk.httpserver</arg>
+                <arg>io.github.ninadgawad.xmlconsumer=jdk.httpserver</arg>
               </compilerArgs>
             </configuration>
           </execution>
@@ -136,7 +136,7 @@
         <configuration>
           <excludedGroups>${test.excludedGroups}</excludedGroups>
           <!-- jdk.httpserver backs the offline HTTP tests; it is not needed at runtime. -->
-          <argLine>@{argLine} --add-modules jdk.httpserver --add-reads com.ninadgawad.xmlconsumer=jdk.httpserver</argLine>
+          <argLine>@{argLine} --add-modules jdk.httpserver --add-reads io.github.ninadgawad.xmlconsumer=jdk.httpserver</argLine>
         </configuration>
       </plugin>
       <plugin>
@@ -145,7 +145,7 @@
         <configuration>
           <archive>
             <manifest>
-              <mainClass>com.ninadgawad.xmlconsumer.cli.Main</mainClass>
+              <mainClass>io.github.ninadgawad.xmlconsumer.cli.Main</mainClass>
               <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
             </manifest>
           </archive>
@@ -180,10 +180,10 @@
                 <rule>
                   <element>PACKAGE</element>
                   <includes>
-                    <include>com.ninadgawad.xmlconsumer.label</include>
-                    <include>com.ninadgawad.xmlconsumer.alerts</include>
-                    <include>com.ninadgawad.xmlconsumer.quakes</include>
-                    <include>com.ninadgawad.xmlconsumer.metar</include>
+                    <include>io.github.ninadgawad.xmlconsumer.label</include>
+                    <include>io.github.ninadgawad.xmlconsumer.alerts</include>
+                    <include>io.github.ninadgawad.xmlconsumer.quakes</include>
+                    <include>io.github.ninadgawad.xmlconsumer.metar</include>
                   </includes>
                   <limits>
                     <limit>
