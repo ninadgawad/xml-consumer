@@ -38,7 +38,6 @@
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.build.outputTimestamp>2026-12-13T00:00:00Z</project.build.outputTimestamp>
-    <main.class>com.ninadgawad.xmlconsumer.cli.Main</main.class>
 
     <!-- Tests tagged "live" need the network; the "live" profile enables them. -->
     <test.excludedGroups>live</test.excludedGroups>
@@ -133,7 +132,6 @@
         <configuration>
           <archive>
             <manifest>
-              <mainClass>${main.class}</mainClass>
               <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
             </manifest>
           </archive>
