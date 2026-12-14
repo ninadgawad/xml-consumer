@@ -1,7 +1,9 @@
 /** Secure, zero-dependency parsers for open-data XML feeds. */
 module com.ninadgawad.xmlconsumer {
+  requires java.net.http;
   requires transitive java.xml;
 
   exports com.ninadgawad.xmlconsumer;
+  exports com.ninadgawad.xmlconsumer.http;
   exports com.ninadgawad.xmlconsumer.security;
 }
