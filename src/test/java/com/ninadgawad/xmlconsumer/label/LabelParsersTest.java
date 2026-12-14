@@ -25,7 +25,10 @@ class LabelParsersTest {
     assertThat(label.effectiveDate()).contains(LocalDate.of(2026, 11, 12));
     assertThat(label.documentType()).isEqualTo("HUMAN PRESCRIPTION DRUG LABEL");
     assertThat(label.labeler()).isEqualTo("Italfarmaco SPA");
-    assertThat(label.title()).startsWith("These highlights").doesNotContain("\n");
+    assertThat(label.title())
+        .startsWith("These highlights")
+        .contains("oral suspension Initial U.S. Approval")
+        .doesNotContain("\n");
   }
 
   @Test

@@ -59,9 +59,31 @@ public final class LabelParser implements FeedParser<Label> {
             version(dom.text(root, "v3:versionNumber/@value")),
             date(dom.text(root, "v3:effectiveTime/@value")),
             dom.text(root, "v3:code/@displayName"),
-            dom.text(root, "v3:title"),
+            dom.nodes(root, "v3:title").stream().map(LabelParser::prose).findFirst().orElse(""),
             dom.text(document, ORGANIZATION),
             products));
+  }
+
+  /** Title text, in which a {@code <br/>} separates words. */
+  private static String prose(Node title) {
+    var text = new StringBuilder();
+    append(title, text);
+    return text.toString().strip().replaceAll("\\s+", " ");
+  }
+
+  private static void append(Node node, StringBuilder text) {
+    switch (node.getNodeType()) {
+      case Node.TEXT_NODE, Node.CDATA_SECTION_NODE -> text.append(node.getNodeValue());
+      case Node.ELEMENT_NODE -> {
+        if ("br".equals(node.getLocalName())) {
+          text.append(' ');
+        }
+        for (Node child = node.getFirstChild(); child != null; child = child.getNextSibling()) {
+          append(child, text);
+        }
+      }
+      default -> {}
+    }
   }
 
   private static Product product(Dom dom, Node node, List<String> routes) {
