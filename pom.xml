@@ -112,7 +112,7 @@
         <version>3.16.0</version>
         <configuration>
           <compilerArgs>
-            <arg>-Xlint:all,-processing,-requires-automatic,-requires-transitive-automatic</arg>
+            <arg>-Xlint:all,-processing,-requires-automatic,-requires-transitive-automatic,-missing-explicit-ctor</arg>
             <arg>-Werror</arg>
           </compilerArgs>
         </configuration>
