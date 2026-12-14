@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="1169f1c6-344d-4f3f-8b82-201d4c5420ca" />
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL" />
+   <title>These highlights do not include all the information needed to use DUVYZAT safely and effectively. See full prescribing information for DUVYZAT.<br />
+      <br />DUVYZAT (givinostat) oral suspension<br />Initial U.S. Approval: 2024</title>
+   <effectiveTime value="20261112" />
+   <setId root="1261e506-f078-4f8d-9738-b8c5aa01e7f8" />
+   <versionNumber value="1" />
+   <author>
+      <time />
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="428179329" root="1.3.6.1.4.1.519.1" />
+            <name>Italfarmaco SPA</name>
+            </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="b93a522c-1b24-4f8b-8e22-f4de3c46ce6c" />
+               <code code="48780-1" displayName="SPL listing data elements section" codeSystem="2.16.840.1.113883.6.1" />
+               <effectiveTime value="20261112" />
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="11797-110" codeSystem="2.16.840.1.113883.6.69" />
+                        <name>DUVYZAT</name>
+                        <formCode code="C42994" displayName="SUSPENSION" codeSystem="2.16.840.1.113883.3.26.1.1" />
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>givinostat</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="8.86" />
+                              <denominator unit="mL" value="1" />
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="5P60F84FBH" codeSystem="2.16.840.1.113883.4.9" />
+                              <name>GIVINOSTAT</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="5P60F84FBH" codeSystem="2.16.840.1.113883.4.9" />
+                                    <name>GIVINOSTAT</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7T1F30V5YH" codeSystem="2.16.840.1.113883.4.9" />
+                              <name>POLYSORBATE 20</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="PDC6A3C0OX" codeSystem="2.16.840.1.113883.4.9" />
+                              <name>GLYCERIN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="mL" value="140" />
+                              <denominator value="1" />
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="11797-110-01" codeSystem="2.16.840.1.113883.6.69" />
+                              <formCode code="C43169" displayName="BOTTLE" codeSystem="2.16.840.1.113883.3.26.1.1" />
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1" />
+                                    <denominator value="1" />
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="11797-110-03" codeSystem="2.16.840.1.113883.6.69" />
+                                    <formCode code="C43182" displayName="CARTON" codeSystem="2.16.840.1.113883.3.26.1.1" />
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1" />
+                                       <statusCode code="active" />
+                                       <effectiveTime>
+                                          <low value="20261112" />
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255" />
+                                 <value code="C112160" displayName="Type 0: Not a Combination Product" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CV" />
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NDA217865" root="2.16.840.1.113883.3.150" />
+                           <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA" />
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28" />
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1" />
+                           <statusCode code="active" />
+                           <effectiveTime>
+                              <low value="20261112" />
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic>
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255" />
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="WHITE" xsi:type="CE">
+                              <originalText>white to off-white or faintly pink</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic>
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255" />
+                           <value code="C73407" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PEACH" xsi:type="CE">
+                              <originalText>peach-cream</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" displayName="ORAL" codeSystem="2.16.840.1.113883.3.26.1.1" />
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component><section><subject><manufacturedProduct>
+  <manufacturedMedicine>
+    <code code="0000-0000" />
+    <name>EXAMPLE KIT</name>
+    <formCode displayName="KIT" />
+    <asEntityWithGeneric><genericMedicine><name /></genericMedicine></asEntityWithGeneric>
+    <part><partProduct>
+      <code code="0000-0001" />
+      <name>EXAMPLE WIPE</name>
+      <formCode displayName="SWAB" />
+      <ingredient classCode="ACTIM">
+        <quantity><numerator value="70" unit="mL" /><denominator value="100" unit="mL" /></quantity>
+        <ingredientSubstance><code code="ND2M416302" /><name>ISOPROPYL ALCOHOL</name></ingredientSubstance>
+      </ingredient>
+      <ingredient classCode="CNTM">
+        <quantity><numerator value="" unit="mg" /><denominator value="1" /></quantity>
+        <ingredientSubstance><name>UNLISTED SUBSTANCE</name></ingredientSubstance>
+      </ingredient>
+    </partProduct></part>
+  </manufacturedMedicine>
+</manufacturedProduct></subject></section></component></structuredBody>
+   </component>
+</document>

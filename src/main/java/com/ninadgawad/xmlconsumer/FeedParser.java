@@ -1,0 +1,32 @@
+package com.ninadgawad.xmlconsumer;
+
+import com.ninadgawad.xmlconsumer.drug.DrugLabelParser;
+import com.ninadgawad.xmlconsumer.drug.DrugListingParser;
+import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.function.Consumer;
+import java.util.stream.Stream;
+
+/**
+ * Turns one XML feed into typed records.
+ *
+ * <p>Implementations are stateless and thread-safe. They never close the stream they are given.
+ *
+ * @param <T> the record type produced
+ */
+public sealed interface FeedParser<T> permits DrugLabelParser, DrugListingParser {
+
+  /**
+   * Reads a document, handing each record to {@code sink} as soon as it is complete.
+   *
+   * @throws FeedParseException if the document is malformed, unsafe or unexpected
+   */
+  void parse(InputStream in, Consumer<? super T> sink);
+
+  /** Reads a whole document and returns its records. */
+  default Stream<T> parse(InputStream in) {
+    var items = new ArrayList<T>();
+    parse(in, items::add);
+    return items.stream();
+  }
+}
